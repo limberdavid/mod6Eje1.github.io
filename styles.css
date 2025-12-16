@@ -1,0 +1,99 @@
+/* --- Fuentes y básicos --- */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* LIMBER label arriba del título */
+.limber-label {
+  font-weight: 900;
+  font-size: 1.2rem;
+  letter-spacing: 0.2em;
+  color: #fbbf24;
+  text-shadow: 0 0 6px #fbbf24, 0 0 12px #f59e0b;
+}
+
+/* Gradiente texto del título */
+.text-gradient {
+  background: linear-gradient(45deg, #fbbf24, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Opacidad para texto secundario */
+.text-light-opacity {
+  opacity: 0.8;
+}
+
+/* Sombra de texto para secciones */
+.text-shadow {
+  text-shadow: 0 0 6px #fbbf24aa;
+}
+
+/* Sección hero */
+.hero-section {
+  background: linear-gradient(120deg, #1e40af, #4b5563);
+  border-radius: 20px;
+  box-shadow: 0 0 25px #fbbf24cc;
+}
+
+/* Cartas (cards) */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px !important;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 8px 25px #fbbf24aa !important;
+  border-color: #fbbf24 !important;
+}
+
+/* Inputs */
+input:focus,
+textarea:focus {
+  border-color: #fbbf24 !important;
+  box-shadow: 0 0 8px #fbbf24aa !important;
+  outline: none !important;
+}
+
+/* Botones */
+.btn-warning {
+  background-color: #f59e0b !important;
+  border-color: #fbbf24 !important;
+  color: #1e293b !important;
+  font-weight: 700;
+  box-shadow: 0 0 12px #fbbf24bb;
+  transition: background-color 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #d97706 !important;
+  border-color: #b45309 !important;
+  color: #fff !important;
+  box-shadow: 0 0 20px #fbbf24;
+}
+
+.btn-outline-warning {
+  color: #fbbf24 !important;
+  border-color: #fbbf24 !important;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-warning:hover {
+  background-color: #fbbf24 !important;
+  color: #1e293b !important;
+  box-shadow: 0 0 12px #fbbf24bb;
+}
+
+/* Bordes y sombras */
+.border-warning {
+  border-color: #fbbf24 !important;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 30px #fbbf24bb !important;
+}
